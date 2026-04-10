@@ -1,0 +1,86 @@
+[
+  {
+    "id": "pm_1",
+    "name": "wallet_alpha",
+    "platform": "polymarket",
+    "niche": "politics",
+    "markets_analyzed": 30,
+    "win_rate": 0.68,
+    "recent_activity_score": 0.8,
+    "consistency_score": 0.7,
+    "notes": "Strong in politics and election markets",
+    "sources": [
+      "mock_data"
+    ]
+  },
+  {
+    "id": "pm_2",
+    "name": "wallet_beta",
+    "platform": "polymarket",
+    "niche": "sports",
+    "markets_analyzed": 20,
+    "win_rate": 0.75,
+    "recent_activity_score": 0.7,
+    "consistency_score": 0.665,
+    "notes": "Performs well in NBA and sports prediction markets",
+    "sources": [
+      "mock_data"
+    ]
+  },
+  {
+    "id": "pm_3",
+    "name": "wallet_gamma",
+    "platform": "polymarket",
+    "niche": "crypto",
+    "markets_analyzed": 40,
+    "win_rate": 0.6,
+    "recent_activity_score": 0.9,
+    "consistency_score": 0.73,
+    "notes": "Focuses on crypto and bitcoin related markets",
+    "sources": [
+      "mock_data"
+    ]
+  },
+  {
+    "id": "ks_1",
+    "name": "kalshi_trader_alpha",
+    "platform": "kalshi",
+    "niche": "politics",
+    "markets_analyzed": 25,
+    "win_rate": 0.65,
+    "recent_activity_score": 0.7,
+    "consistency_score": 0.635,
+    "notes": "Simulated Kalshi trader data",
+    "sources": [
+      "mock_data"
+    ]
+  },
+  {
+    "id": "ks_2",
+    "name": "kalshi_trader_beta",
+    "platform": "kalshi",
+    "niche": "weather",
+    "markets_analyzed": 15,
+    "win_rate": 0.72,
+    "recent_activity_score": 0.6,
+    "consistency_score": 0.6,
+    "notes": "Simulated Kalshi trader data",
+    "sources": [
+      "mock_data"
+    ]
+  },
+  {
+    "id": "ks_3",
+    "name": "kalshi_trader_gamma",
+    "platform": "kalshi",
+    "niche": "sports",
+    "markets_analyzed": 35,
+    "win_rate": 0.78,
+    "recent_activity_score": 0.85,
+    "consistency_score": 0.785,
+    "notes": "Simulated Kalshi trader data",
+    "sources": [
+      "mock_data"
+    ]
+  }
+]

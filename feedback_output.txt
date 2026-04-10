@@ -1,0 +1,3 @@
+Feedback saved successfully.
+Trader: pm_1
+Outcome score: 0.8

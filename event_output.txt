@@ -1,0 +1,3 @@
+Saved enriched event to data/events.json
+Event title: Will Biden win the election?
+Category: politics
